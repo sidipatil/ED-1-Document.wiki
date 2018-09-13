@@ -78,6 +78,8 @@ Rank the objectives in order of decreasing value of importance and the list is
 Based on the information gathered through interaction with client, initial survey and completing phase 
 
 1.1 the problem definition is formulated as follows
+  Problem definition version 1
 
- 
+Designer cloth folding machine which reduces human effort
+ By folding and organising them . The machine should also reduce time and must have power backup. It should be user friendly.
 
