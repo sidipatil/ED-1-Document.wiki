@@ -83,3 +83,20 @@ Based on the information gathered through interaction with client, initial surve
 Designer cloth folding machine which reduces human effort
  By folding and organising them . The machine should also reduce time and must have power backup. It should be user friendly.
 
+
+1.2 Identify constraints
+Identified Constraints:
+1. below 5,000.
+2. limited storage.
+3. limited type of clothes.
+4.Size of the machine.
+
+
+
+Problem definition version 2
+
+
+Design cloth folding machine which reduces human effort by folding and organising them. The machine also reduces the time .The machine should also have power backup. It should be user friendly the machine should consume less time .It should be mobile and occupy less space.
+
+
+
