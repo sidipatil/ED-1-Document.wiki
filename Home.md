@@ -47,6 +47,15 @@ The information gathered through basic survey and customer interaction
 |         |         |
 |         |         |
 
+1.1 Clients objectives## 
+
+|Sl.no|Objectives|
+|-----|----------|
+|1.|Type of clothes|
+|2.|Space|
+|3.|Power backup|
+|4.|Mobile|
+
 
 
 
