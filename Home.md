@@ -64,3 +64,20 @@ The information gathered through basic survey and customer interaction
 |Space|0 |****|0 |1 |1 |
 |Power backup|0 |1 |****|1 |1 |
 |Mobile|0 |0 |0 |****|0 |
+
+Rank the objectives in order of decreasing value of importance and the list is  
+
+1. Type of clothes
+
+2.Space
+
+3.Power backup
+
+4.Mobile
+
+Based on the information gathered through interaction with client, initial survey and completing phase 
+
+1.1 the problem definition is formulated as follows
+
+ 
+
