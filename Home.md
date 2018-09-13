@@ -24,6 +24,18 @@ for this problem.
 |10. Show me the machine notify you after folding.
 |11. What are the features do you expect from machine.|
 
+|Answer such as.|.  |
+|---------------|---|
+|1. Shirt, T shirts and pants|Establish objectives|
+|2. Near the dressing room.
+|3. Yes the machine required power backup.
+|4. Yes the machine should be mobile.|
+|5. Below 5000 rupees|Establish constraints|
+|6. Story about 20 and fold one at a time.
+|7. The machine can only fold shirts, T shirts and trousers.|
+|8.
+
+
 
 
 
