@@ -24,7 +24,7 @@ for this problem.
 |10. Show me the machine notify you after folding.
 |11. What are the features do you expect from machine.|
 
-|Answer such as.|.  |
+|Answer such as.|  |
 |---------------|---|
 |1. Shirt, T shirts and pants|Establish objectives|
 |2. Near the dressing room.
