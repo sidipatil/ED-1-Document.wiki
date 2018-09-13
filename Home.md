@@ -33,7 +33,10 @@ for this problem.
 |5. Below 5000 rupees|Establish constraints|
 |6. Story about 20 and fold one at a time.
 |7. The machine can only fold shirts, T shirts and trousers.|
-|8.
+|8.yes the machine can sense the type of dress by the help of given input by user.|Established constraints|
+|9. The machine can differentiate different types of clothes.
+|10. Estimation should notify after the complete process.
+|11. It should also steam the clothes.|
 
 
 
