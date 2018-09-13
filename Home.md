@@ -99,4 +99,12 @@ Problem definition version 2
 Design cloth folding machine which reduces human effort by folding and organising them. The machine also reduces the time .The machine should also have power backup. It should be user friendly the machine should consume less time .It should be mobile and occupy less space.
 
 
+1.3 Establish functions 
+1. Sense size and type and clothes.
+2. Notifying the user after finishing the given work.
+3. steaming the clothes.
+
+Design cloth folding machine which reduces from an effort by folding and organising them. The machine should also reduces the time. The cost of machine should not exceed 5000/-. The machine should work automatically and must have power backup. It should be user friendly it should consume less power. it should consume less space and it should sense the size and type of the cloth through the input given by the user. It should steam the cloth as well, and should notify the user after completion of the process.
+
+
 
