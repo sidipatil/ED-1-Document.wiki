@@ -16,7 +16,13 @@ for this problem.
 |2. Where do you want the machine to be placed.
 |3. Do you want the machine to have power backup.
 |4. Should the machine be mobile.|
-
+|5. How much money  would you like to spend on it.|Establish constraints|
+|6. How many clothes would you like the machine to fold and store cloth.
+|7. Do you want a machine to fold all kinds of clothes.|
+|8. Should it be able to divide different types of clothes.|Establish functions|
+|9.Should it be able to sense the size and type of of cloth.
+|10. Show me the machine notify you after folding.
+|11. What are the features do you expect from machine.|
 
 
 
