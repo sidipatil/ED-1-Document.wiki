@@ -12,7 +12,7 @@ for this problem.
 
 |Questions|prospecti|
 |---------|---------|
-|What kind of clothes do you like to fold|objectives|
+|1.What kind of clothes do you like to fold.2.where do you want the machine to be placed3.Do you want the machine to have power backup.4.Should the machine be mobile|Establish Objectives|
 
 
 
