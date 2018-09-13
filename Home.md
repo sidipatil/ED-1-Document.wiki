@@ -38,6 +38,11 @@ for this problem.
 |10. Estimation should notify after the complete process.
 |11. It should also steam the clothes.|
 
+The information gathered through basic survey and customer interaction
+|Observations and from lit.survey|Requirements|
+|---------|---------|
+|         |.        |
+
 
 
 
