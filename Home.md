@@ -58,4 +58,9 @@ The information gathered through basic survey and customer interaction
 
 
 
-
+|Objectives|Type of cloth|Space|Power backup|Mobile|Score|
+|:---|:---:|:---:|:---:|:---:|---:|
+|Type of cloth|****|1 |1 |1 |3 |
+|Space|0 |****|0 |1 |1 |
+|Power backup|0 |1 |****|1 |1 |
+|Mobile|0 |0 |0 |****|0 |
