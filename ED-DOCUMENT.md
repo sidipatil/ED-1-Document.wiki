@@ -1,14 +1,15 @@
 
-Template for problem definition
+# Template for problem definition
 
 
-         Designers: ASHISH, SIDDALINGANAGOUDA, VINOD, VISHAL 
+         Designers: ASHISH, SIDDALINGANAGOUDA, VINOD, VISHAL. 
 
-Clients: Prof. JYOTI GADAD
-Users: Prof. JYOTI GADAD 
+Clients: Prof. JYOTI GADAD.
+Users: Prof. JYOTI GADAD. 
 
-It is generally seen during festivals and special occasions that all the clothing shops are very crowded. The salesman and the labour find it difficult to entertain all the customers as organizing the clothes simultaneously is a tedious task. Propose a solution 
+ It is generally seen during festivals and special occasions that all the clothing shops are very crowded. The salesman and the labour find it difficult to entertain all the customers as organizing the clothes simultaneously is a tedious task. Propose a solution 
 for this problem.
+
 
 |Questions|designer usage|
 |---------|---------|
@@ -38,7 +39,7 @@ for this problem.
 |10. Estimation should notify after the complete process.
 |11. It should also steam the clothes.|
 
-The information gathered through basic survey and customer interaction
+# The information gathered through basic survey and customer interaction
 
 |lit.survey|Requirement|
 |-----------|-----------|
@@ -65,23 +66,22 @@ The information gathered through basic survey and customer interaction
 |Power backup|0 |1 |****|1 |1 |
 |Mobile|0 |0 |0 |****|0 |
 
-Rank the objectives in order of decreasing value of importance and the list is  
+## Rank the objectives in order of decreasing value of importance and the list is  
 
-1. Type of clothes
+1. Type of clothes.
 
-2.Space
+2.Space.
 
-3.Power backup
+3.Power backup.
 
-4.Mobile
+4.Mobile.
 
-Based on the information gathered through interaction with client, initial survey and completing phase 
+## Based on the information gathered through interaction with client, initial survey and completing phase 
 
-1.1 the problem definition is formulated as follows
+1.1  the problem definition is formulated as follows
   Problem definition version 1
 
-Designer cloth folding machine which reduces human effort
- By folding and organising them . The machine should also reduce time and must have power backup. It should be user friendly.
+Designer cloth folding machine which reduces human effort By folding and organizing them . The machine should also reduce time and must have power backup. It should be user friendly.
 
 
 1.2 Identify constraints
@@ -96,7 +96,7 @@ Identified Constraints:
 Problem definition version 2
 
 
-Design cloth folding machine which reduces human effort by folding and organising them. The machine also reduces the time .The machine should also have power backup. It should be user friendly the machine should consume less time .It should be mobile and occupy less space.
+Design cloth folding machine which reduces human effort by folding and organizing them. The machine also reduces the time .The machine should also have power backup. It should be user friendly the machine should consume less time .It should be mobile and occupy less space.
 
 
 1.3 Establish functions 
@@ -104,7 +104,7 @@ Design cloth folding machine which reduces human effort by folding and organisin
 2. Notifying the user after finishing the given work.
 3. steaming the clothes.
 
-Design cloth folding machine which reduces from an effort by folding and organising them. The machine should also reduces the time. The cost of machine should not exceed 5000/-. The machine should work automatically and must have power backup. It should be user friendly it should consume less power. it should consume less space and it should sense the size and type of the cloth through the input given by the user. It should steam the cloth as well, and should notify the user after completion of the process.
+Design cloth folding machine which reduces from an effort by folding and organizing them. The machine should also reduces the time. The cost of machine should not exceed 5000/-. The machine should work automatically and must have power backup. It should be user friendly it should consume less power. it should consume less space and it should sense the size and type of the cloth through the input given by the user. It should steam the cloth as well, and should notify the user after completion of the process.
 
 
 
